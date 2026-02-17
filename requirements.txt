@@ -1,0 +1,16 @@
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+nltk
+spacy
+torch
+transformers
+datasets
+streamlit
+shap
+joblib
+gnews
+feedparser
+requests
